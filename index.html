@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CIT Login</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #ffffff; 
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+    }
+    .login-container {
+      background: #f9f9f9;
+      padding: 40px 30px;
+      border-radius: 15px;
+      box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+      width: 350px;
+      text-align: center;
+    }
+    .login-container img {
+      width: 100px;
+      margin-bottom: 15px;
+    }
+    .login-container h2 {
+      margin-bottom: 25px;
+      color: #004080; 
+    }
+    .login-container input {
+      width: 100%;
+      padding: 12px;
+      margin: 8px 0;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      outline: none;
+    }
+    .login-container input:focus {
+      border-color: #004080; 
+    }
+    .login-container button {
+      width: 100%;
+      padding: 12px;
+      margin-top: 15px;
+      border: none;
+      background: #004080; 
+      color: white;
+      font-size: 16px;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+    .login-container button:hover {
+      background: #0066cc; 
+    }
+    .login-container p {
+      margin-top: 15px;
+      font-size: 14px;
+    }
+    .login-container a {
+      color: #004080;
+      text-decoration: none;
+    }
+    .login-container a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <div class="login-container">
+    <!-- CIT logo -->
+    <img src="https://uploads.sarvgyan.com/2014/03/Coimbatore-Institute-of-Technology-Coimbatore.jpg" alt="CIT Logo">
+    <h2>CIT Login</h2>
+    <form>
+      <input type="text" placeholder="Username" required>
+      <input type="password" placeholder="Password" required>
+      <button type="submit">Login</button>
+    </form>
+    <p>Forgot your password? <a href="#">Click here</a></p>
+  </div>
+</body>
+</html>
